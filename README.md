@@ -1,8 +1,7 @@
 <p align="center">
   <samp>
     <a href="https://linkedin.com/in/arul-raaj">linkedin</a> .
-    <!-- <a href="#">portfolio</a> . -->
-    <a href="https://x.com/designedByArul">twitter</a>
+    <a href="#">portfolio</a>
   </samp>
 </p>
 
